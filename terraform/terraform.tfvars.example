@@ -1,0 +1,21 @@
+# terraform.tfvars.example
+# Copia este archivo a terraform.tfvars y configura tus valores
+
+# Configuración del proyecto
+project_name = "whatsapp-chatbot"
+environment  = "dev"
+aws_region   = "us-east-1"
+
+# Perfil de AWS (opcional - deja comentado si usas el perfil por defecto)
+aws_profile = "terraform-dev"
+
+# Credenciales de Twilio (NUNCA commitear estos valores)
+# twilio_account_sid = "YOUR_TWILIO_ACCOUNT_SID"
+# twilio_auth_token  = "YOUR_TWILIO_AUTH_TOKEN"
+
+# Configuración de Lambda
+lambda_timeout     = 30
+lambda_memory_size = 128
+
+# Configuración de logs
+log_retention_days = 14
